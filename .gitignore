@@ -16,3 +16,10 @@ settings.json
 # Release artifacts (built by build/release.ps1, published via GitHub Releases)
 dist/
 settings.local.json
+
+# Agent files stay out of the repository.
+.claude/
+CLAUDE.md
+AGENTS.md
+CONTRIBUTING.md
+.cursorrules
