@@ -84,5 +84,6 @@ Reporting a vulnerability: [SECURITY.md](SECURITY.md).
 | Document | Contents |
 |---|---|
 | [docs/development.md](docs/development.md) | Contribution guide: build, tests, release, CI, commit rules |
+| [CHANGELOG.md](CHANGELOG.md) | Changes in each release |
 | [SECURITY.md](SECURITY.md) | Supported versions and private vulnerability reporting |
 | [LICENSE](LICENSE) | MIT |

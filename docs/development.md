@@ -21,11 +21,11 @@ The xUnit tests in `tests/CredVault.Tests/` use the real Windows Credential Mana
 
 ## Release
 
-`build/release.ps1 -Version vX.Y.Z` publishes a self-contained single-file `win-x64` build, signs it with the code-signing certificate named by thumbprint in `CurrentUser\My` (unsigned with a warning when the certificate is absent), and writes the zip and its SHA-256 to `dist/`.
+Changes go under the Unreleased heading of `CHANGELOG.md`. The version lives in `CredVault/CredVault.csproj` (`<Version>`) and changes only in the commit that prepares a release, which also turns Unreleased into that version's section. `build/release.ps1 -Version vX.Y.Z`, with the same version, publishes a self-contained single-file `win-x64` build, signs it with the code-signing certificate named by thumbprint in `CurrentUser\My` (unsigned with a warning when the certificate is absent), and writes the zip and its SHA-256 to `dist/`.
 
 ## CI
 
-`.github/workflows/ci.yml` on push to `main` and on pull requests:
+`.github/workflows/ci.yml` on push to `main` or `dev` and on pull requests:
 
 | Job | Where | Runs |
 |---|---|---|
